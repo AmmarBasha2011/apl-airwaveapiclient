@@ -1,20 +1,20 @@
 {
-  "name": "airwaveapiclient",
-  "package": "airwaveapiclient",
-  "version": "1.0.0",
-  "title": "مكتبة airwaveapiclient — مكتبة airwaveapiclient للغة APL للغة APL",
-  "description": "مكتبة airwaveapiclient للغة APL. كلمات عربية للغة APL تلف حزمة airwaveapiclient.",
-  "entry": "airwaveapiclient_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "airwaveapiclient"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "airwaveapiclient"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-airwaveapiclient"
+ "name": "airwaveapiclient",
+ "package": "airwaveapiclient",
+ "version": "1.0.0",
+ "title": "مكتبة airwaveapiclient للغة APL",
+ "description": "مكتبة airwaveapiclient للغة APL. كلمات عربية للغة APL تلف حزمة airwaveapiclient.",
+ "entry": "airwaveapiclient_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "airwaveapiclient"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "airwaveapiclient"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-airwaveapiclient"
 }
